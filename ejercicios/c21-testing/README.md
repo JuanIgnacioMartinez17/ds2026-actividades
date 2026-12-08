@@ -2,6 +2,8 @@
 
 Copia de C20 con Vitest configurado en frontend y backend.
 
+> La práctica C23 se encuentra realizada dentro de esta carpeta de C21; no está separada en otra carpeta.
+
 ## Frontend
 
 Desde esta carpeta:
